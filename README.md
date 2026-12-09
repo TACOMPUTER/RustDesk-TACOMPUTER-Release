@@ -1,2 +1,34 @@
-# RustDesk-TACOMPUTER-Release
-RustDesk Mod by TACOMPUTER
+# RustDesk Mod by TACOMPUTER
+
+Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk Team, trang chủ [rustdesk.com](https://rustdesk.com)).
+Phiên bản gốc: **1.5.4**. Chỉ sử dụng cho cá nhân.
+
+## Tải về
+
+Thay `v2026.12.08` bằng phiên bản mod muốn tải (xem mục [Releases](../../releases)).
+
+**Windows (PowerShell)**
+```powershell
+$v = "v2026.12.08"
+iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.exe" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
+```
+Dùng bản cài đặt thì đổi `.exe` thành `.msi` (cả trong link và tên file lưu).
+
+**Linux (Mint / Ubuntu / Debian)**
+```bash
+v=v2026.12.08
+wget "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.deb" -O rustdesk-mod.deb
+sudo apt install ./rustdesk-mod.deb
+```
+
+Tên file: `rustdesk-<phiên bản gốc>-x86_64_Mod-ClaudeAI-<phiên bản mod>.<exe|msi|deb>`. Mã SHA256 nằm trong ghi chú của từng release.
+
+## Change log
+
+### v2026.12.08 (RustDesk 1.5.4)
+- **Local Address Book**: tab sổ địa chỉ máy nội bộ (tên tùy chỉnh, ID / IP / hostname, thêm, sửa, xóa, tìm kiếm, kết nối nhanh, nhập từ file cũ, lưu trong `Address_Book.txt`).
+- **Kết nối bằng hostname**: `PC-KETOAN`, `PC-KETOAN:8289`, `pc.local`; dùng được cả ở ô nhập ID chính, không cần nhập port. Recent giữ tên hostname.
+- **Recent / Favorites tách riêng**: xóa máy khỏi Recent không làm mất khỏi Favorites; thêm nút mở thư mục dữ liệu.
+- **Trạng thái Online** (xanh) cho máy kết nối trực tiếp bằng IP / hostname.
+- **Mặc định**: bật Direct IP Access (port 8289); mật khẩu một lần dài 8 ký tự.
+- **About**: ghi chú bản quyền Mod by TACOMPUTER.
