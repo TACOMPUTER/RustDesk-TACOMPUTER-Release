@@ -1,7 +1,7 @@
 # RustDesk Mod by TACOMPUTER
 
 Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk Team, trang chủ [rustdesk.com](https://rustdesk.com)).
-Phiên bản gốc: **1.5.4**. Chỉ sử dụng cho cá nhân.
+Phiên bản gốc: **1.5.4**. Chỉ sử dụng cho cá nhân (ILA).
 
 ## Tải về
 
