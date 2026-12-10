@@ -8,12 +8,20 @@ Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk 
 
 Thay `v2026.12.08` bằng phiên bản mod muốn tải (xem mục [Releases](../../releases)).
 
-**Windows (PowerShell)**
+**Windows (PowerShell) .exe (chạy ngay)**
 ```powershell
 $v = "v2026.12.08"
 iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.exe" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 Start-Process "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 ```
+
+**Windows (PowerShell) .msi (cài đặt)**
+```powershell
+$v = "v2026.12.08"
+iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.msi" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.msi"
+Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""
+```
+
 Lệnh trên tải về rồi chạy file ngay. Dùng bản cài đặt thì đổi `.exe` thành `.msi` (trong link và tên file lưu) và thay dòng cuối bằng `Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""`.
 
 **Linux (Mint / Ubuntu / Debian)**
