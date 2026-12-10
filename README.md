@@ -6,25 +6,25 @@ Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk 
 
 ## Tải về
 
-Thay `v2026.12.08` bằng phiên bản mod muốn tải (xem mục [Releases](../../releases)).
+Thay `v2026.12.09` bằng phiên bản mod muốn tải (xem mục [Releases](../../releases)).
 
 **Windows (PowerShell) .exe (chạy ngay)**
 ```powershell
-$v = "v2026.12.08"
+$v = "v2026.12.09"
 iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.exe" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 Start-Process "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 ```
 
 **Windows (PowerShell) .msi (cài đặt)**
 ```powershell
-$v = "v2026.12.08"
+$v = "v2026.12.09"
 iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.msi" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.msi"
 Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""
 ```
 
 **Linux (Mint / Ubuntu / Debian)**
 ```bash
-v=v2026.12.08
+v=v2026.12.09
 wget "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.deb" -O rustdesk-mod.deb
 sudo apt install ./rustdesk-mod.deb
 ```
@@ -32,6 +32,11 @@ sudo apt install ./rustdesk-mod.deb
 Tên file: `rustdesk-<phiên bản gốc>-x86_64_Mod-ClaudeAI-<phiên bản mod>.<exe|msi|deb>`. Mã SHA256 nằm trong ghi chú của từng release.
 
 ## Change log
+
+### v2026.12.09 (RustDesk 1.5.4)
+- **Ngôn ngữ**: giao diện mặc định tiếng Việt.
+- **Cập nhật**: tắt mặc định 2 mục tự kiểm tra / tự cập nhật phần mềm (tránh bị ghi đè bằng bản gốc).
+- **About**: bố cục lại phần ghi chú Mod by TACOMPUTER-ClaudeAI.
 
 ### v2026.12.08 (RustDesk 1.5.4)
 - **Local Address Book**: tab sổ địa chỉ máy nội bộ (tên tùy chỉnh, ID / IP / hostname, thêm, sửa, xóa, tìm kiếm, kết nối nhanh, nhập từ file cũ, lưu trong `Address_Book.txt`).
