@@ -22,8 +22,6 @@ iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download
 Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""
 ```
 
-Lệnh trên tải về rồi chạy file ngay. Dùng bản cài đặt thì đổi `.exe` thành `.msi` (trong link và tên file lưu) và thay dòng cuối bằng `Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""`.
-
 **Linux (Mint / Ubuntu / Debian)**
 ```bash
 v=v2026.12.08
