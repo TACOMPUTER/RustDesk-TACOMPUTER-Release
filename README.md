@@ -1,7 +1,6 @@
-# RustDesk Mod by TACOMPUTER
+# RustDesk Mod by TACOMPUTER-ClaudeAI
 
-Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk Team, trang chủ [rustdesk.com](https://rustdesk.com)).
-Phiên bản gốc: **1.5.4**. Chỉ sử dụng cho cá nhân (ILA).
+Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk Team, trang chủ [rustdesk.com](https://rustdesk.com/)). Phiên bản gốc: **1.5.4**. Chỉ sử dụng cho chính tôi (và ILA).
 
 > Đây là bản mod không chính thức, không liên kết với tác giả RustDesk. RustDesk là tên của dự án gốc.
 
@@ -13,8 +12,9 @@ Thay `v2026.12.08` bằng phiên bản mod muốn tải (xem mục [Releases](..
 ```powershell
 $v = "v2026.12.08"
 iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.4-x86_64_Mod-ClaudeAI-$v.exe" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
+Start-Process "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 ```
-Dùng bản cài đặt thì đổi `.exe` thành `.msi` (cả trong link và tên file lưu).
+Lệnh trên tải về rồi chạy file ngay. Dùng bản cài đặt thì đổi `.exe` thành `.msi` (trong link và tên file lưu) và thay dòng cuối bằng `Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""`.
 
 **Linux (Mint / Ubuntu / Debian)**
 ```bash
