@@ -3,6 +3,8 @@
 Mod từ [RustDesk](https://github.com/rustdesk/rustdesk) (tác giả: RustDesk Team, trang chủ [rustdesk.com](https://rustdesk.com)).
 Phiên bản gốc: **1.5.4**. Chỉ sử dụng cho cá nhân (ILA).
 
+> Đây là bản mod không chính thức, không liên kết với tác giả RustDesk. RustDesk là tên của dự án gốc.
+
 ## Tải về
 
 Thay `v2026.12.08` bằng phiên bản mod muốn tải (xem mục [Releases](../../releases)).
